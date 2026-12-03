@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi, I'm Shafoora Syed! 👋
 
-<!--
-**shafoorasyed/shafoorasyed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final Year B.Tech Computer Science Student
 
-Here are some ideas to get you started:
+💻 Interested in Software Development and Web Development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Skills
+- C
+- Python
+- Java
+- HTML, CSS, JavaScript
+
+### Projects
+- Personal Portfolio Website
+- Anti-Sleep Alarm for Drivers
+
+### Internship
+- Artificial Intelligence Intern – Internspark
+
+### Education
+- B.Tech CSE – Tirumala Engineering College
+- CGPA: 8.7
+
+### Connect with Me
+- [LinkedIn](https://linkedin.com/in/shafoora-syed-9286b2364)
+- [My Portfolio](https://shafoorasyed.github.io/portfolio/)
